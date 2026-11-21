@@ -1,3 +1,4 @@
+aid: apigee
 name: Apigee
 
 description: Apigee is Google Cloud's native API management platform for building, managing, and securing APIs across any use case, environment, or scale. It provides API proxies, security, rate limiting, quotas, analytics, monetization, and developer portal capabilities.
@@ -40,7 +41,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://www.apigee.com/about/sites/default/files/apigee-logo.png
 
